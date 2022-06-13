@@ -1,2 +1,2 @@
-[Home](Home)
-[Contributing](Contributing)
+* [Home](Home)
+* [Contributing](Contributing)
