@@ -1,3 +1,5 @@
+* [A Lot of Progress in Work](2009-06-11-a-lot-of-progress-in-work)
+* [VB.NET Integration Tests for re-linq](2009-09-28-vb-net-integration-tests-for-re-linq)
 * [re-linq now on CodePlex](2009-11-09-re-linq-now-on-codeplex)
 * [re-linq on CodePlex (by Fabian)](2009-11-10-re-linq-on-codeplex)
 * [re-linq and partial trust](2009-12-30-re-linq-and-partial-trust)
