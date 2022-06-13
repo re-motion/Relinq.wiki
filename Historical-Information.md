@@ -1,1 +1,8 @@
-* 
+* [re-linq now on CodePlex](2009-11-09-re-linq-now-on-codeplex)
+* [re-linq on CodePlex (by Fabian)](2009-11-10-re-linq-on-codeplex)
+* [re-linq and partial trust](2009-12-30-re-linq-and-partial-trust)
+* [re-linq: Now stand-alone](2010-01-11-re-linq-now-stand-alone)
+* [re-linq now with partial trust support](2010-06-10-re-linq-now-with-partial-trust-support)
+* [Weekly builds now on CodePlex](2011-01-31-weekly-builds-now-on-codeplex)
+* [Namespace Change](2011-04-11-Namespace-Change)
+* [Now on NuGet (with symbols)](2012-08-28-now-on-nuget-with-symbols)
